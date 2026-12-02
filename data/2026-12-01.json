@@ -1,5 +1,137 @@
 [
   {
+    "id": "mx6e29xpkcgj91",
+    "date": "2026-12-01",
+    "sourceType": "portal",
+    "sourceName": "The Information",
+    "company": "",
+    "language": "en",
+    "title": "Nvidia CEO Jensen Huang Admits to Mistakes but Denies Smuggling in House Testimony",
+    "summary": "Nvidia CEO Jensen Huang admitted in congressional testimony Tuesday to “serious mistakes” in his personal life, including multiple affairs, but insisted that Nvidia has complied with export control laws and never sold advanced AI chips to customers it believed would divert the hardware to China. ...",
+    "url": "https://www.theinformation.com/briefings/nvidia-ceo-jensen-huang-admits-mistakes-denies-smuggling-house-testimony"
+  },
+  {
+    "id": "mx6e29xpgh6n46",
+    "date": "2026-12-01",
+    "sourceType": "portal",
+    "sourceName": "The Information",
+    "company": "",
+    "language": "en",
+    "title": "How A Chip Glut Could Help AI Startups",
+    "summary": "After all these months of AI leaders complaining that there’s just not enough compute to go around, the tide seems to be turning. As my colleagues reported on Monday, companies that sell servers have recently been scrambling to offload inventory, while the rates on some multiyear chip rental contrac",
+    "url": "https://www.theinformation.com/articles/chip-glut-help-ai-startups"
+  },
+  {
+    "id": "mx6e29xp58484k",
+    "date": "2026-12-01",
+    "sourceType": "portal",
+    "sourceName": "The Information",
+    "company": "",
+    "language": "en",
+    "title": "Anthropic Releases Papers on Lattice Cryptography",
+    "summary": "Anthropic on Monday released four theoretical papers on lattice cryptography, a technique that uses extremely difficult math problems to encrypt information. The announcement comes after a cryptic post from an Anthropic engineer that triggered fears among corporate cybersecurity executives and ...",
+    "url": "https://www.theinformation.com/briefings/anthropic-releases-papers-lattice-cryptography"
+  },
+  {
+    "id": "mx6e29xputwdvp",
+    "date": "2026-12-01",
+    "sourceType": "portal",
+    "sourceName": "The Information",
+    "company": "",
+    "language": "en",
+    "title": "Amazon’s AI Book Crackdown Hits Stripe-Powered Startups",
+    "summary": "Amazon is clamping down on the AI slop that has increasingly dominated the self-published books it sells&mdash;including by cutting off a key form of payments to the entrepreneurs producing the material.\n\nAmazon recently restricted a wide range of payment processors that were handling royalty paymen",
+    "url": "https://www.theinformation.com/articles/amazons-ai-book-crackdown-hits-stripe-powered-startups"
+  },
+  {
+    "id": "mx6e2e4ixnpuca",
+    "date": "2026-12-01",
+    "sourceType": "wechat",
+    "sourceName": "量子位",
+    "company": "",
+    "language": "zh",
+    "title": "报名从速｜来MEET2027！听AI前沿实践者交出“判断”",
+    "summary": "12.9 北京，来MEET2027现场",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247957804&idx=4&sn=3a5d621f5e11f9e6709c7add4f372563"
+  },
+  {
+    "id": "mx6e2e4ixi5y84",
+    "date": "2026-12-01",
+    "sourceType": "wechat",
+    "sourceName": "量子位",
+    "company": "",
+    "language": "zh",
+    "title": "世界模型学会“脑补”了：镜头被遮挡也能持续演化，5B模型STEVO-Bench总分第一｜NeurIPS'26",
+    "summary": "视频模型终于接上了被遮住的那段变化",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247957804&idx=3&sn=8eb97f3d50c3511a26c14a8c3b73156c"
+  },
+  {
+    "id": "mx6e2e4i8u5ehy",
+    "date": "2026-12-01",
+    "sourceType": "wechat",
+    "sourceName": "量子位",
+    "company": "",
+    "language": "zh",
+    "title": "刚刚，Meta爆改升级Scaling Law",
+    "summary": "可以预测模型训练的整个过程了。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247957804&idx=2&sn=1cf681a7cd92c7cd12fae28005c898e6"
+  },
+  {
+    "id": "mx6e2e4itixnx8",
+    "date": "2026-12-01",
+    "sourceType": "wechat",
+    "sourceName": "量子位",
+    "company": "",
+    "language": "zh",
+    "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+    "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247957804&idx=1&sn=6e6e6fddb0a9665ff9b3a53401f4d9ff"
+  },
+  {
+    "id": "mx6e2e7pnz0t8b",
+    "date": "2026-12-01",
+    "sourceType": "wechat",
+    "sourceName": "机器之心",
+    "company": "",
+    "language": "zh",
+    "title": "刚刚，DeepSeek开源！国产芯片扛起AI推理",
+    "summary": "刚刚，DeepSeek 正式开源高性能推理框架 DeepInfer 在华为昇腾平台上的全套生产级推理代码（采用 Apache 2.0 协议）。&#xA;&#xA;该方案已在真实业务中承接 DeepSeek-V4.1-Flash 的大规模用户流量，标志着新一代国产算力按高标准提供大模型线上推理服务的能力通过实战验证。&#xA;&#xA;官方披露的 12 月 1 日 16:00—18:00 线上实测数据显示，在华为昇腾 950DT-PC16 UBL128 机型上（P:D 卡比 1.24:1），面对平均 98.44K Tokens 的超长输入与 97.20% 的缓存命中率，模型 P50/P90 首字",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077466&idx=1&sn=64b030e7cc4b7fddb26fc361f5f2b81d"
+  },
+  {
+    "id": "mx6e2eb7ac5lza",
+    "date": "2026-12-01",
+    "sourceType": "wechat",
+    "sourceName": "新智元",
+    "company": "",
+    "language": "zh",
+    "title": "前沿模型的Robot-Use，成功率仅13%！离真正可用还有多远？",
+    "summary": "前沿模型的Robot-Use，成功率仅13%！离真正可用还有多远？",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652746280&idx=3&sn=c12d5e80d999646b8efd34a9ab1f48a6"
+  },
+  {
+    "id": "mx6e2eb757tq8k",
+    "date": "2026-12-01",
+    "sourceType": "wechat",
+    "sourceName": "新智元",
+    "company": "",
+    "language": "zh",
+    "title": "中国版马斯克太空梦！穿越者要造自己的「太空班车」",
+    "summary": "中国版马斯克太空梦！穿越者要造自己的「太空班车」",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652746280&idx=2&sn=104d918b85502d9cdaa1fe7c5b7dd235"
+  },
+  {
+    "id": "mx6e2eb7cgk1b3",
+    "date": "2026-12-01",
+    "sourceType": "wechat",
+    "sourceName": "新智元",
+    "company": "",
+    "language": "zh",
+    "title": "刚刚，百度开源秒登全球趋势榜！前DeepSeek大神又出神作",
+    "summary": "5亿参数拿下千亿旗舰绝活",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652746280&idx=1&sn=fc0863d9c865428777ad2f7a42f5919d"
+  },
+  {
     "id": "mx4jriy6bt4m7i",
     "date": "2026-12-01",
     "sourceType": "portal",

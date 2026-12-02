@@ -1,0 +1,46 @@
+[
+  {
+    "id": "mx6e29xpb6f2mk",
+    "date": "2026-12-03",
+    "sourceType": "portal",
+    "sourceName": "The Information",
+    "company": "",
+    "language": "en",
+    "title": "Nvidia’s Desktop Chips Become China’s Fallback for AI Training",
+    "summary": "Chinese AI companies including ByteDance have recently found they can train AI models on Nvidia chips made for desktop computers by connecting large numbers of them together, according to three people with direct knowledge of the matter.\n\nThe workaround gives the Chinese companies a way to keep buil",
+    "url": "https://www.theinformation.com/articles/nvidias-desktop-chips-become-chinas-fallback-ai-training"
+  },
+  {
+    "id": "mx6e2aukwcsffa",
+    "date": "2026-12-03",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "Lack of AI stocks helps London’s FTSE 100 outpace Wall Street",
+    "summary": "UK index beats S&P 500 and Nasdaq 100 over five years thanks to high dividend yields and low weighting in techTechnology sector",
+    "url": "https://www.ft.com/content/70376dd9-66f5-4c85-8886-b872e396bbe0?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mx6e2aukns2c1s",
+    "date": "2026-12-03",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "‘Pervert glasses’ and my part in their (I hope) downfall",
+    "summary": "Images and videos taken without consent on smart glasses are a gift for those who want to exploit women and girls onlineTechnology sector",
+    "url": "https://www.ft.com/content/01981c95-b3fb-4a54-b6c6-766730987c26?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mx6e2auke6zcy9",
+    "date": "2026-12-03",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "Jensen Huang urges faster AI development in first public appearance since Nvidia crisis",
+    "summary": "Chief executive appeared to make light of brief exile from chipmaker at Washington conferenceArtificial intelligence",
+    "url": "https://www.ft.com/content/e41fe9b1-faff-46c3-ba13-14d5a4b13dbb?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  }
+]
