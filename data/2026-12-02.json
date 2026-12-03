@@ -1,5 +1,115 @@
 [
   {
+    "id": "mx823ybrxtitsg",
+    "date": "2026-12-02",
+    "sourceType": "company",
+    "sourceName": "OpenAI",
+    "company": "OpenAI",
+    "language": "en",
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership"
+  },
+  {
+    "id": "mx823ybr34guwj",
+    "date": "2026-12-02",
+    "sourceType": "company",
+    "sourceName": "OpenAI",
+    "company": "OpenAI",
+    "language": "en",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
+  },
+  {
+    "id": "mx823ybracbzsc",
+    "date": "2026-12-02",
+    "sourceType": "company",
+    "sourceName": "OpenAI",
+    "company": "OpenAI",
+    "language": "en",
+    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+    "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+    "url": "https://openai.com/business/customer-stories/godaddy"
+  },
+  {
+    "id": "mx823ybr616cjl",
+    "date": "2026-12-02",
+    "sourceType": "company",
+    "sourceName": "OpenAI",
+    "company": "OpenAI",
+    "language": "en",
+    "title": "Momentic builds software tests that adapt as products change",
+    "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+    "url": "https://openai.com/business/customer-stories/momentic"
+  },
+  {
+    "id": "mx8240l9z7l1zu",
+    "date": "2026-12-02",
+    "sourceType": "wechat",
+    "sourceName": "机器之心",
+    "company": "",
+    "language": "zh",
+    "title": "可灵开源VibeVideoAgent：为基于Coding的视频生成构建感知闭环",
+    "summary": "让编码智能体在制作全过程中「看见、听见」自己渲染的草稿并定位修复。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077612&idx=3&sn=4e3b81178829945a7926e4b7be587db7"
+  },
+  {
+    "id": "mx8240l9z5kzz8",
+    "date": "2026-12-02",
+    "sourceType": "wechat",
+    "sourceName": "机器之心",
+    "company": "",
+    "language": "zh",
+    "title": "GitHub万星大佬扎堆B站当UP主，中文AI开源有了第二主场",
+    "summary": "写代码在GitHub，找用户、找队友、找灵感，都在B站。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077612&idx=2&sn=0d2aa0844495a8b976f126e65a6adbbb"
+  },
+  {
+    "id": "mx8240l9zdpom7",
+    "date": "2026-12-02",
+    "sourceType": "wechat",
+    "sourceName": "机器之心",
+    "company": "",
+    "language": "zh",
+    "title": "openPangu首发昇腾950低精度训练，全面解锁国产算力潜力",
+    "summary": "千卡训练 MFU 51%，单 Token 时延 2 毫秒！",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651077612&idx=1&sn=158eb3482f0e91037b23b4ca8b424492"
+  },
+  {
+    "id": "mx8240o795pget",
+    "date": "2026-12-02",
+    "sourceType": "wechat",
+    "sourceName": "新智元",
+    "company": "",
+    "language": "zh",
+    "title": "成功率仅26%！从屏幕到机器人，Agent从上下文中学会新规则了吗？",
+    "summary": "成功率仅26%！从屏幕到机器人，Agent从上下文中学会新规则了吗？",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652746541&idx=3&sn=50f9879d647089341b597a0fd374ac1f"
+  },
+  {
+    "id": "mx8240o7rsyh2i",
+    "date": "2026-12-02",
+    "sourceType": "wechat",
+    "sourceName": "新智元",
+    "company": "",
+    "language": "zh",
+    "title": "2027 IEEE Fellow放榜：华人占比41%创历史新高！",
+    "summary": "2027 IEEE Fellow放榜：华人占比41%创历史新高！",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652746541&idx=2&sn=f77193445edc52b925ff0609fb2e31c4"
+  },
+  {
+    "id": "mx8240o741tpvj",
+    "date": "2026-12-02",
+    "sourceType": "wechat",
+    "sourceName": "新智元",
+    "company": "",
+    "language": "zh",
+    "title": "全行业被GPT-6掀翻，国产黑马带队硬刚！量产万台把成本打穿",
+    "summary": "全行业被GPT-6掀翻，国产黑马带队硬刚！量产万台把成本打穿",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652746541&idx=1&sn=b66147f61eba1eeb96ec2cbb858c0383"
+  },
+  {
     "id": "mx6e29xpxk9dxc",
     "date": "2026-12-02",
     "sourceType": "portal",

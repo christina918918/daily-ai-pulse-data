@@ -1,0 +1,112 @@
+[
+  {
+    "id": "mx823x8h974dx8",
+    "date": "2026-12-04",
+    "sourceType": "portal",
+    "sourceName": "The Information",
+    "company": "",
+    "language": "en",
+    "title": "Why Snowflake Is Winning the AI Trade and Salesforce Isn’t",
+    "summary": "Quarterly results from Snowflake and Salesforce on Wednesday provided another example of how software companies’ performance moves in opposite directions in the AI era, depending on the business models they started with.",
+    "url": "https://www.theinformation.com/articles/snowflake-winning-ai-trade-salesforce"
+  },
+  {
+    "id": "mx823x8hi7ogtg",
+    "date": "2026-12-04",
+    "sourceType": "portal",
+    "sourceName": "The Information",
+    "company": "",
+    "language": "en",
+    "title": "Some AI Developers Are Renting Out Servers They Don’t Need",
+    "summary": "Did some AI developers overcommit to renting servers they no longer need?That’s the sense we’ve gotten from conversations with people in the trenches of buying and selling graphics processing units. Brokers that sit in the middle of transactions say that some AI startups are quietly trying to resell",
+    "url": "https://www.theinformation.com/articles/ai-developers-renting-servers-need"
+  },
+  {
+    "id": "mx823y85n24z8k",
+    "date": "2026-12-04",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "OpenAI and Anthropic disclosures triggered US encryption warning",
+    "summary": "Discoveries signalled that the technology would come under threat from AI sooner than anticipatedTechnology sector, Artificial intelligence",
+    "url": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mx823y85w4tin2",
+    "date": "2026-12-04",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "Jensen Huang hammered by Senators over AI chip smuggling and national security",
+    "summary": "Nvidia CEO grilled in fiery hearing over relationship with a woman suspected to be a Chinese spyTechnology sector",
+    "url": "https://www.ft.com/content/e0407c02-32b8-4974-9b20-6172fe6587a3?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mx823y85wsuv88",
+    "date": "2026-12-04",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "Nvidia hearing as it happened: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing",
+    "summary": "CEO faces questions over relationship with suspected Chinese spy in Senate testimonyArtificial intelligence",
+    "url": "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mx823y85b49iqa",
+    "date": "2026-12-04",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "Banks brace for multibillion-dollar bill to accelerate cyber security overhaul",
+    "summary": "Regulators have urged lenders to move faster on encryption technology before it is undermined by rapid advances in AITechnology sector",
+    "url": "https://www.ft.com/content/be0d5e23-34eb-475b-aa24-fe9092d4145b?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mx823y85x2f34o",
+    "date": "2026-12-04",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "Bitcoin tumbles as NSA warning sparks crypto security fears",
+    "summary": "Circle, Coinbase and Strategy slump on threat to digital asset infrastructure Technology sector",
+    "url": "https://www.ft.com/content/7a7b7097-f413-4f35-9a29-b0aaf9d6e015?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mx823y85fzjugs",
+    "date": "2026-12-04",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "Latest Isa rates",
+    "summary": "Up-to-date tax-efficient savings dealsInvestments",
+    "url": "https://www.ft.com/content/75ba3055-625c-4cb5-894b-0696a38f5e79?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mx823y853mm9tx",
+    "date": "2026-12-04",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "AI job cuts in tech sector are a signal of what is to come",
+    "summary": "As the impact of the technology spreads, there are important lessonsTechnology sector, Artificial intelligence",
+    "url": "https://www.ft.com/content/8ace2f9b-412f-4174-9b96-1bbe0988b561?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mx823yidgaz4il",
+    "date": "2026-12-04",
+    "sourceType": "company",
+    "sourceName": "Google Gemini",
+    "company": "Google Gemini",
+    "language": "en",
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+  }
+]
