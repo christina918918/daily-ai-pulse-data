@@ -1,5 +1,104 @@
 [
   {
+    "id": "mx9uenaoa1c06r",
+    "date": "2026-12-04",
+    "sourceType": "portal",
+    "sourceName": "The Information",
+    "company": "",
+    "language": "en",
+    "title": "Why the Data Center Bond Drought Puts Bridge Loans in Focus",
+    "summary": "Greetings!A dry spell in new bond issuance to finance data center projects has dragged on for the past couple of months. But if you’ve been looking for a fresh read on AI infrastructure, it’s worth watching the short-term bank loans that developers are still taking out. Data center developer Core Sc",
+    "url": "https://www.theinformation.com/articles/data-center-bond-drought-puts-bridge-loans-focus"
+  },
+  {
+    "id": "mx9uenao612wj8",
+    "date": "2026-12-04",
+    "sourceType": "portal",
+    "sourceName": "The Information",
+    "company": "",
+    "language": "en",
+    "title": "YouTube Discusses Opening Some Ad Sales to Outside Firms Such as Yahoo",
+    "summary": "For more than a decade, YouTube has required advertisers to buy and manage ad space using the tools of Google, YouTube’s parent, rather than from outside firms. Now, facing slowing ad growth, YouTube is considering a change of course.\n\nYouTube executives have been meeting regularly with publishers a",
+    "url": "https://www.theinformation.com/articles/youtube-discusses-opening-ad-sales-outside-firms-yahoo"
+  },
+  {
+    "id": "mx9ueo20dkr2p0",
+    "date": "2026-12-04",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "Burnham’s AI tipping point",
+    "summary": "Plus, a curriculum shake-up and ‘micro’ cost of living measures Artificial intelligence",
+    "url": "https://www.ft.com/content/94f4dca1-b01d-4878-bdaa-72dd6fd0b1fa?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mx9ueo20oan5xk",
+    "date": "2026-12-04",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "Buffett’s ‘one of a kind’ example for investors",
+    "summary": "Calling the Berkshire Hathaway sage the best is a significant understatementInvestments",
+    "url": "https://www.ft.com/content/fe0e5d7c-253d-4ed1-a370-1bc71244a4c9?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mx9ueo204ibduh",
+    "date": "2026-12-04",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "FT book award winner Mallaby on AI: We stand ‘in the foothills of the singularity’",
+    "summary": "Author of ‘The Infinity Machine’ says book on DeepMind co-founder will ‘live on’ as he turns attention to Anthropic’s AmodeiTechnology sector, Artificial intelligence",
+    "url": "https://www.ft.com/content/9789cfbe-a418-41cb-bdc4-80fffb5ab9e4?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mx9ueo20pmu1ku",
+    "date": "2026-12-04",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "God’s whispers, delivered by unicycle",
+    "summary": "AI is solving mathematical problems humans have not. Where does the community go from here?Artificial intelligence",
+    "url": "https://www.ft.com/content/96b3b815-0d4b-4525-9161-367bd530b16b?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mx9ueo202s4wh5",
+    "date": "2026-12-04",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "The humbling of Jensen Huang",
+    "summary": "A gruelling three days in Washington leave Nvidia’s chief struggling to retain credibility with lawmakers and industry colleagues Technology sector",
+    "url": "https://www.ft.com/content/85e78bb6-9e5e-4acf-a0c2-1290c81d1c46?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mx9ueo203alaad",
+    "date": "2026-12-04",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "‘Grand Theft Auto VI’ sparks outrage in China over Taiwanese flag",
+    "summary": "Blockbuster video game is latest in list of foreign properties to offend Chinese censorsTechnology sector",
+    "url": "https://www.ft.com/content/5feeaaa9-e3d0-4d3b-b861-6af23a4bb13a?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mx9ueo5qn89s5w",
+    "date": "2026-12-04",
+    "sourceType": "company",
+    "sourceName": "OpenAI",
+    "company": "OpenAI",
+    "language": "en",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+  },
+  {
     "id": "mx8v94f75jgb5e",
     "date": "2026-12-04",
     "sourceType": "portal",
