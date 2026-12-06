@@ -1,5 +1,38 @@
 [
   {
+    "id": "mxb92ym48815gj",
+    "date": "2026-12-04",
+    "sourceType": "wechat",
+    "sourceName": "机器之心",
+    "company": "",
+    "language": "zh",
+    "title": "视线突然被挡，抓取成功率暴跌！BAVO-Bench与A-FAR让机器人学会主动找视野",
+    "summary": "让机器人在遮挡中主动找回视野。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078299&idx=3&sn=2c257d38ff0e87f9ae26b59f627d3584"
+  },
+  {
+    "id": "mxb92ym44ubw0o",
+    "date": "2026-12-04",
+    "sourceType": "wechat",
+    "sourceName": "机器之心",
+    "company": "",
+    "language": "zh",
+    "title": "尚未公开的密码学突破，让美国国家安全局紧急拉闸",
+    "summary": "现代密码体系的安全性正面临重新评估。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078299&idx=2&sn=86b826a7d7502c1c052e9b450fae49b0"
+  },
+  {
+    "id": "mxb92ym456pvdn",
+    "date": "2026-12-04",
+    "sourceType": "wechat",
+    "sourceName": "机器之心",
+    "company": "",
+    "language": "zh",
+    "title": "实测：观宇芯算最新开源仿真平台AsterMind（星鉴），如何解决太空算力规模化难题",
+    "summary": "在大规模建设太空算力前，如何评估不同方案的实际表现，以提升真正的服务效率。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078299&idx=1&sn=7b87b0e078538f991ea708fae12207f3"
+  },
+  {
     "id": "mx9uenaoa1c06r",
     "date": "2026-12-04",
     "sourceType": "portal",
