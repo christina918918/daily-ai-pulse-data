@@ -1,5 +1,60 @@
 [
   {
+    "id": "mxkcgc88yc85ub",
+    "date": "2026-12-11",
+    "sourceType": "portal",
+    "sourceName": "The Information",
+    "company": "",
+    "language": "en",
+    "title": "Open-Source AI Is Quickly Gaining Ground. Safety Efforts Are Far Behind",
+    "summary": "U.S. businesses are increasingly turning to open-source AI. But the companies developing such models don’t know how to prevent hackers and other adversaries from using them in cyberattacks or other dangerous actions&mdash;and are only in the early stages of trying to figure it out.\n\nProponents say o",
+    "url": "https://www.theinformation.com/articles/open-source-ai-quickly-gaining-ground-safety-efforts-far-behind"
+  },
+  {
+    "id": "mxkcgd4etldaaq",
+    "date": "2026-12-11",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "Brazil backs ‘big tech tax’, inflaming US tensions",
+    "summary": "More than a dozen tech titans including Meta and Google are likely to be hit with the levyTechnology sector",
+    "url": "https://www.ft.com/content/0a6c7a91-a0ea-4120-be26-2bec58f26ca6?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mxkcgd4e0imz0g",
+    "date": "2026-12-11",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "What are your top investment tips for 2027?",
+    "summary": "You flooded my inbox with great ideas — here are my favouritesInvestments",
+    "url": "https://www.ft.com/content/bb7b1eab-27f8-4f97-b85d-53c0226f832e?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mxkcgd4emzvyu4",
+    "date": "2026-12-11",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "Britain and Europe need grand strategy, not micromanagement",
+    "summary": "We must work together to protect our interests in a world of much greater disorderGeopolitics",
+    "url": "https://www.ft.com/content/4699ae25-97a9-4f8f-b582-9b5a16e786a6?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mxkcgdgq6pk1fd",
+    "date": "2026-12-11",
+    "sourceType": "company",
+    "sourceName": "OpenAI",
+    "company": "OpenAI",
+    "language": "en",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+  },
+  {
     "id": "mxiwbc0ykowal3",
     "date": "2026-12-11",
     "sourceType": "portal",
