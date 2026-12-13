@@ -1,0 +1,79 @@
+[
+  {
+    "id": "mxln0m0aw47i7n",
+    "date": "2026-12-13",
+    "sourceType": "portal",
+    "sourceName": "The Information",
+    "company": "",
+    "language": "en",
+    "title": "Jensen’s Amends, Elon’s Halt and a Fond Farewell",
+    "summary": "Welcome, Weekenders! Actually, I should say…farewell, Weekenders, as these words mark the final edition of this newsletter. It’s been my distinct pleasure to talk through what’s happening in tech and the lives of the technorati with you each week. God knows it has not at all been boring. Since I too",
+    "url": "https://www.theinformation.com/articles/jensens-amends-elons-halt-fond-farewell"
+  },
+  {
+    "id": "mxln0mzzw59es0",
+    "date": "2026-12-13",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "How AI is helping bosses hack Christmas",
+    "summary": "From sifting emails to managing festive rotas and shopping, senior executives share tips on making the most of tech toolsArtificial intelligence",
+    "url": "https://www.ft.com/content/39f01a38-644d-4765-bfff-d9949eb7c6a6?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mxln0mzzifsqjd",
+    "date": "2026-12-13",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "AI boom drives record rise in computer prices",
+    "summary": "Prices are rising at more than twice the rate of overall inflation in the US, Eurozone, Canada and UK Technology sector",
+    "url": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mxln0mzzsywmz8",
+    "date": "2026-12-13",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "Canada and India sign deal to cut or lower 95% of tariffs",
+    "summary": "Agreement comes at the close of Narendra Modi’s visit and marks a turnaround in relations between the two nationsGlobal trade",
+    "url": "https://www.ft.com/content/70e1687d-5dcb-4671-a2ed-1d74edb8ee49?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mxln0paj0dadvr",
+    "date": "2026-12-13",
+    "sourceType": "wechat",
+    "sourceName": "机器之心",
+    "company": "",
+    "language": "zh",
+    "title": "机器人不只是执行指令！Agentic Robotics综述拆解自主行动的四大能力",
+    "summary": "从执行任务的机器人出发，梳理四项功能、19项代表性评测基准和四个未来方向。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080250&idx=3&sn=b11c2cb48c36d34918a39660b7191016"
+  },
+  {
+    "id": "mxln0pajm5ngf5",
+    "date": "2026-12-13",
+    "sourceType": "wechat",
+    "sourceName": "机器之心",
+    "company": "",
+    "language": "zh",
+    "title": "显存不够，SSD来凑！古早RTX 3090硬跑DeepSeek V4.1 Flash",
+    "summary": "老卡新用。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080250&idx=2&sn=3cf8c21b75d590c01786a27da71f525a"
+  },
+  {
+    "id": "mxln0paj03g7rn",
+    "date": "2026-12-13",
+    "sourceType": "wechat",
+    "sourceName": "机器之心",
+    "company": "",
+    "language": "zh",
+    "title": "OpenAI震撼首发！AI开始创造人类读不懂的数学理论了",
+    "summary": "同样攻克数学难题，OpenAI和 Anthropic有什么不同？",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080250&idx=1&sn=cfca41defa816705678682eed0dac5bf"
+  }
+]
