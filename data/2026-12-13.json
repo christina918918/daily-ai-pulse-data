@@ -1,5 +1,82 @@
 [
   {
+    "id": "mxn3bl4girbrdu",
+    "date": "2026-12-13",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami",
+    "summary": "Rules from Washington on access to chips and Nvidia scandal are complicating talksGlobal trade",
+    "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mxn3bnf6h0pda8",
+    "date": "2026-12-13",
+    "sourceType": "wechat",
+    "sourceName": "量子位",
+    "company": "",
+    "language": "zh",
+    "title": "量子位编辑作者招聘",
+    "summary": "3个岗位（含实习），不设边界",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247969837&idx=3&sn=cbdaaa0218f875b3f6c7d4a40cddada1"
+  },
+  {
+    "id": "mxn3bnf6qlmir3",
+    "date": "2026-12-13",
+    "sourceType": "wechat",
+    "sourceName": "量子位",
+    "company": "",
+    "language": "zh",
+    "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
+    "summary": "“AI时代的奈飞正在冉冉升起”",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247969837&idx=2&sn=ac0f73f843c4a148d647dea8b20ccd7f"
+  },
+  {
+    "id": "mxn3bnf6ovofxi",
+    "date": "2026-12-13",
+    "sourceType": "wechat",
+    "sourceName": "量子位",
+    "company": "",
+    "language": "zh",
+    "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+    "summary": "数学家已验证",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247969837&idx=1&sn=15d0bf0a1ae02d3e4ae8f12cd2e7cfcf"
+  },
+  {
+    "id": "mxn3bnklwbyk3d",
+    "date": "2026-12-13",
+    "sourceType": "wechat",
+    "sourceName": "新智元",
+    "company": "",
+    "language": "zh",
+    "title": "Opus 5.5用代码生成视频仅60.9分！港科广新基准揭开视频交付盲区",
+    "summary": "Opus 5.5用代码生成视频仅60.9分！港科广新基准揭开视频交付盲区",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652748569&idx=3&sn=7471acf26e508f16fa10dc81a7a60e21"
+  },
+  {
+    "id": "mxn3bnklikiqbp",
+    "date": "2026-12-13",
+    "sourceType": "wechat",
+    "sourceName": "新智元",
+    "company": "",
+    "language": "zh",
+    "title": "Claude霸榜最「爹味儿」AI！暗自篡改42.8%人类命令：我这是为你好",
+    "summary": "Claude霸榜最「爹味儿」AI！暗自篡改42.8%人类命令：我这是为你好",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652748569&idx=2&sn=301952d0906fda22088c958a89c0753e"
+  },
+  {
+    "id": "mxn3bnklg38rif",
+    "date": "2026-12-13",
+    "sourceType": "wechat",
+    "sourceName": "新智元",
+    "company": "",
+    "language": "zh",
+    "title": "OpenAI再出黎曼猜想与abc猜想新证明！连发12篇论文向数学皇冠发起总攻",
+    "summary": "OpenAI再出黎曼猜想与abc猜想新证明！连发12篇论文向数学皇冠发起总攻",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652748569&idx=1&sn=84fb3ff349d83fa38449733703b3f4ec"
+  },
+  {
     "id": "mxln0m0aw47i7n",
     "date": "2026-12-13",
     "sourceType": "portal",
