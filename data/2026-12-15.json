@@ -1,5 +1,82 @@
 [
   {
+    "id": "mxpxxnlpjf68cw",
+    "date": "2026-12-15",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "G20 summit as it happened: Trump says Zelenskyy should resign to secure peace in Ukraine, intended to discuss AI with China’s Xi",
+    "summary": "US president set to discuss AI guardrails with Xi Jinping as G20 summit concludesArtificial intelligence, Geopolitics",
+    "url": "https://www.ft.com/content/20c8b381-cea0-4ad4-b26b-02fd89c126af?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mxpxxnra2mg44z",
+    "date": "2026-12-15",
+    "sourceType": "company",
+    "sourceName": "OpenAI",
+    "company": "OpenAI",
+    "language": "en",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+  },
+  {
+    "id": "mxpxxy10u1h17s",
+    "date": "2026-12-15",
+    "sourceType": "wechat",
+    "sourceName": "量子位",
+    "company": "",
+    "language": "zh",
+    "title": "量子位编辑作者招聘",
+    "summary": "3个岗位（含实习），不设边界",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247970546&idx=4&sn=1ab77026af60270ba3ad50f54cdc3daa"
+  },
+  {
+    "id": "mxpxxy100adcnn",
+    "date": "2026-12-15",
+    "sourceType": "wechat",
+    "sourceName": "量子位",
+    "company": "",
+    "language": "zh",
+    "title": "国产RISC-V大核「香山」喜迎1000 Fork里程碑，下一个目标：100万颗中国芯",
+    "summary": "全球最强开源CPU来自中国",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247970546&idx=3&sn=df3e64c4bf2caaf0e94ea3e1b776226c"
+  },
+  {
+    "id": "mxpxxy10u29bdb",
+    "date": "2026-12-15",
+    "sourceType": "wechat",
+    "sourceName": "量子位",
+    "company": "",
+    "language": "zh",
+    "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
+    "summary": "重塑算力分配",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247970546&idx=2&sn=e594321e4366dd341444bc9890a06df5"
+  },
+  {
+    "id": "mxpxxy10hr3zxt",
+    "date": "2026-12-15",
+    "sourceType": "wechat",
+    "sourceName": "量子位",
+    "company": "",
+    "language": "zh",
+    "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+    "summary": "物理AI的数据生产线，进入Harness时代",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247970546&idx=1&sn=001ec0a1cb18691c35212be305d50572"
+  },
+  {
+    "id": "mxpxxy3jr7eepf",
+    "date": "2026-12-15",
+    "sourceType": "wechat",
+    "sourceName": "机器之心",
+    "company": "",
+    "language": "zh",
+    "title": "OpenAI宣称解决比尔猜想，并再证费马大定理",
+    "summary": "今天下午，OpenAI 宣称证明比尔猜想，顺带给出了费马大定理的新证明。&#xA;&#xA;这是 OpenAI 公开数学仓库 openai/math 的第 9 号拉取请求，一次性改动 2,937 个文件，新增 155,503 行代码与文档。&#xA;&#xA;随着编号 Family 385 的 4 篇新论文入库，这座由未发布内部模型产出的仓库已累计收录 752 篇手稿、380 个结果家族。&#xA;&#xA;此次更新的核心宣称是证明了比尔猜想（Beal’s conjecture），并由此给出费马大定理的新证明。&#xA;&#xA;比尔猜想由美国银行家兼业余数学家 Andrew Beal 于 1",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080881&idx=1&sn=92cbb0309458d8d3b47b02a145e2d732"
+  },
+  {
     "id": "mxovt7abqt8j1c",
     "date": "2026-12-15",
     "sourceType": "portal",
