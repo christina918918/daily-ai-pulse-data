@@ -1,5 +1,16 @@
 [
   {
+    "id": "mxqwxgu48vwroh",
+    "date": "2026-12-15",
+    "sourceType": "wechat",
+    "sourceName": "新智元",
+    "company": "",
+    "language": "zh",
+    "title": "OpenAI最强模型，刚刚攻破加强版费马大定理",
+    "summary": "OpenAI 尚未发布的前沿模型，给悬赏 100 万美元的「加强版费马大定理」写出了两份证明。&#xA;&#xA;当地时间 12 月 14 日，OpenAI 公布了这项研究。模型要解决的是数论界 33 年无解的 Beal（比尔）猜想。&#xA;&#xA;一份证明写在 45 页的论文里，另一份用数学证明助手 Lean 写成，采用了不同的证法，可供计算机逐步核查。&#xA;&#xA;从 Beal 猜想推出费马大定理，OpenAI 只用了 6 行代码。&#xA;&#xA;最后 6 行，为什么这么短？&#xA;&#xA;3² + 4² = 5²&#xA;&#xA;把三个平方同时换成立方，再怎么换底数，",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749099&idx=1&sn=f59891aca95f7a4b1b1d69e7c20386f8"
+  },
+  {
     "id": "mxpxxnlpjf68cw",
     "date": "2026-12-15",
     "sourceType": "portal",
