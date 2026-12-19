@@ -1,5 +1,71 @@
 [
   {
+    "id": "mxtpmetc8ofc0l",
+    "date": "2026-12-17",
+    "sourceType": "wechat",
+    "sourceName": "量子位",
+    "company": "",
+    "language": "zh",
+    "title": "量子位编辑作者招聘",
+    "summary": "3个岗位（含实习），不设边界",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247970974&idx=3&sn=476a1f7f307bd9b783593cacfd85653f"
+  },
+  {
+    "id": "mxtpmetci0b48e",
+    "date": "2026-12-17",
+    "sourceType": "wechat",
+    "sourceName": "量子位",
+    "company": "",
+    "language": "zh",
+    "title": "小扎新视频模型反超Seedance 2.5！真就北美字节呗",
+    "summary": "图像生成模型Muse Image 2也来了",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247970974&idx=2&sn=9c0225814c10f974d42f146d4fc0db43"
+  },
+  {
+    "id": "mxtpmetcjcncya",
+    "date": "2026-12-17",
+    "sourceType": "wechat",
+    "sourceName": "量子位",
+    "company": "",
+    "language": "zh",
+    "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片了",
+    "summary": "国产算力生态迎来新变量",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247970974&idx=1&sn=202423c91fd7d7bf12fab3724fd3d295"
+  },
+  {
+    "id": "mxtpmex84x26w8",
+    "date": "2026-12-17",
+    "sourceType": "wechat",
+    "sourceName": "新智元",
+    "company": "",
+    "language": "zh",
+    "title": "准确率仅56%！视频理解基准VIKON用「知识冲突」考倒13款大模型",
+    "summary": "准确率仅56%！视频理解基准VIKON用「知识冲突」考倒13款大模型",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749560&idx=3&sn=e49373c1a85ec493e6f268b3272911da"
+  },
+  {
+    "id": "mxtpmex855b5b1",
+    "date": "2026-12-17",
+    "sourceType": "wechat",
+    "sourceName": "新智元",
+    "company": "",
+    "language": "zh",
+    "title": "美国CS专业爆冷，在读生暴跌近20%！年轻人转头学修空调",
+    "summary": "美国CS专业爆冷，在读生暴跌近20%！年轻人转头学修空调",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749560&idx=2&sn=a6825f3131760cb4085a9c9963e8f4de"
+  },
+  {
+    "id": "mxtpmex8o4m30g",
+    "date": "2026-12-17",
+    "sourceType": "wechat",
+    "sourceName": "新智元",
+    "company": "",
+    "language": "zh",
+    "title": "豆包工作日活冲破1200万！进厂一年省下3000万电费，双11追单抢爆款",
+    "summary": "有了豆包工作后，AI 终于在千行百业长出触手了",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652749560&idx=1&sn=0ffec8a9752afd82195c0f2fe5798c10"
+  },
+  {
     "id": "mxsal9i0bub5ww",
     "date": "2026-12-17",
     "sourceType": "portal",
