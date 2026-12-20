@@ -1,5 +1,126 @@
 [
   {
+    "id": "mxv3u2t4spaf8w",
+    "date": "2026-12-19",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "Germany’s Diehl family enters race for TK Elevator business",
+    "summary": "Industrialist group seeks to diversify business in deal that has attracted global private equity firmsInvestments",
+    "url": "https://www.ft.com/content/70964d13-4dc0-4261-ac57-c332c480e996?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mxv3u2t4icexra",
+    "date": "2026-12-19",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "Tidings from ‘A Christmas Carol’ for the IPO market",
+    "summary": "The two core objectives of a flotation — providing liquidity and broadening ownership — are increasingly detachedInvestments",
+    "url": "https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mxv3u2t4jwh11i",
+    "date": "2026-12-19",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "Santa Claude is coming to town. No more checking it twice",
+    "summary": "The end of having to fill in online forms is AI’s greatest gift to usArtificial intelligence",
+    "url": "https://www.ft.com/content/7b1ee53f-9ab6-4ac1-a88d-46a024da71a3?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mxv3u2t4t5p54h",
+    "date": "2026-12-19",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "Anthropic analysts take many paths to non-enlightenment",
+    "summary": "The maker of the Claude chatbot’s value hangs on things no mortal can knowInvestments",
+    "url": "https://www.ft.com/content/238a4ffc-f479-4e30-ad72-9981c53b6369?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mxv3u2t4wzmoq2",
+    "date": "2026-12-19",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "The FT stock picking game reaches a thrilling conclusion",
+    "summary": "It was like the hare and the tortoise — if the hare wonInvestments",
+    "url": "https://www.ft.com/content/85a32ded-39cb-4f80-9375-9a19f7bc26a5?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mxv3u2t472f642",
+    "date": "2026-12-19",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "‘The truth is too ominous for our brains’: Simon Rich on his OpenAI movie Artificial",
+    "summary": "What makes the American comedy writer well-placed to chart the rise of Sam Altman and our replacement by ‘a new species’?Technology sector, Artificial intelligence",
+    "url": "https://www.ft.com/content/d7491da8-a436-4b0d-908e-59c7ea689690?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mxv3u2t4mj2v2l",
+    "date": "2026-12-19",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "Could Christmas toys of yesteryear beat the stock market?",
+    "summary": "Nostalgia powers returns from collectible toys, but they struggle to beat global stocksInvestments",
+    "url": "https://www.ft.com/content/5634a936-15de-4ae7-b988-a84120acdf24?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mxv3u2t4birx1i",
+    "date": "2026-12-19",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "How AI is warping the job market for software developers",
+    "summary": "Coders capable of using AI agents can command much higher salaries, according to recruitment dataTechnology sector, Artificial intelligence",
+    "url": "https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mxv3u4jv1gpcnt",
+    "date": "2026-12-19",
+    "sourceType": "wechat",
+    "sourceName": "量子位",
+    "company": "",
+    "language": "zh",
+    "title": "量子位编辑作者招聘",
+    "summary": "3个岗位（含实习），不设边界",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971238&idx=3&sn=bec6398427d4271857748640db183bbe"
+  },
+  {
+    "id": "mxv3u4jvwey0pv",
+    "date": "2026-12-19",
+    "sourceType": "wechat",
+    "sourceName": "量子位",
+    "company": "",
+    "language": "zh",
+    "title": "Grok“土豆姐”神级提示词，狂省40% Token",
+    "summary": "“Agent不需要代码注释和Docstrings”",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971238&idx=2&sn=0315132a0f07f524f4a203f2af1530a2"
+  },
+  {
+    "id": "mxv3u4jv5lqh8o",
+    "date": "2026-12-19",
+    "sourceType": "wechat",
+    "sourceName": "量子位",
+    "company": "",
+    "language": "zh",
+    "title": "万万没想到，剪映是GPT-6.3 Astra的最大受益应用啊",
+    "summary": "模型进得来，能力出得去",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw==&mid=2247971238&idx=1&sn=6fe969db7411ce73b37d04e710476cb8"
+  },
+  {
     "id": "mxtpmaze045bk3",
     "date": "2026-12-19",
     "sourceType": "portal",
