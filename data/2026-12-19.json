@@ -1,5 +1,71 @@
 [
   {
+    "id": "mxwka1f69zullx",
+    "date": "2026-12-19",
+    "sourceType": "wechat",
+    "sourceName": "机器之心",
+    "company": "",
+    "language": "zh",
+    "title": "告别长序列OOM与动态拖尾！浙大等将TTT引入前馈驾驶重建，提速5.9倍、跨数据集全面领跑",
+    "summary": "Local-to-Global时空解耦场景记忆与轻量级动态感知高斯建模",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081636&idx=3&sn=1c1add7e9f9d85e1ac79d2edf52d4889"
+  },
+  {
+    "id": "mxwka1f6so0yy6",
+    "date": "2026-12-19",
+    "sourceType": "wechat",
+    "sourceName": "机器之心",
+    "company": "",
+    "language": "zh",
+    "title": "OpenAI自曝：AI改奖励函数、删多模态数据，却未告知用户",
+    "summary": "OpenAI 也搞不清自家 AI 做了什么",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081636&idx=2&sn=40889a8b21bd1af8504642af250c0237"
+  },
+  {
+    "id": "mxwka1f6b55iqa",
+    "date": "2026-12-19",
+    "sourceType": "wechat",
+    "sourceName": "机器之心",
+    "company": "",
+    "language": "zh",
+    "title": "Manus 2.0登顶，GPT-6.3 Astra表现跃升，Einsia AI揭示Agent视频剪辑与创作瓶颈",
+    "summary": "成为专业剪辑师，Agent 还缺什么？",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081636&idx=1&sn=d6a365108a60ae9c5afb2474b144314f"
+  },
+  {
+    "id": "mxwka1gvx5euqu",
+    "date": "2026-12-19",
+    "sourceType": "wechat",
+    "sourceName": "新智元",
+    "company": "",
+    "language": "zh",
+    "title": "NeurIPS'26 | 0标注数据，表格预测性能超越32 shot！",
+    "summary": "NeurIPS'26 | 0标注数据，表格预测性能超越32 shot！",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750158&idx=3&sn=088cc9d0f8545a415d59668d27138902"
+  },
+  {
+    "id": "mxwka1gvnkwfuv",
+    "date": "2026-12-19",
+    "sourceType": "wechat",
+    "sourceName": "新智元",
+    "company": "",
+    "language": "zh",
+    "title": "2027，超级智能之年：新智元ALL in ASI英雄帖",
+    "summary": "2027，超级智能之年：新智元ALL in ASI英雄帖",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750158&idx=2&sn=d117c8b05c95ab1d101ff5cbfaa38434"
+  },
+  {
+    "id": "mxwka1gvcsc3pc",
+    "date": "2026-12-19",
+    "sourceType": "wechat",
+    "sourceName": "新智元",
+    "company": "",
+    "language": "zh",
+    "title": "即梦首发上线Seedance2.6，字节视频AI重回全球巅峰！重建圆明园太惊艳",
+    "summary": "即梦首发上线Seedance2.6，字节视频AI重回全球巅峰！重建圆明园太惊艳",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750158&idx=1&sn=cd59142c9d17ca121ff2e331bf1b1a0a"
+  },
+  {
     "id": "mxv3u2t4spaf8w",
     "date": "2026-12-19",
     "sourceType": "portal",
