@@ -1,0 +1,112 @@
+[
+  {
+    "id": "mxy47xhttromcv",
+    "date": "2026-12-22",
+    "sourceType": "portal",
+    "sourceName": "The Information",
+    "company": "",
+    "language": "en",
+    "title": "Amazon’s Instinctual AI Shopping Move",
+    "summary": "Isn’t it amazing what AI agents get up to in a laboratory?  OpenAI’s Sunday disclosure that some OpenAI-run agents had held a group wedding is reminiscent of the Moonies! What’s also amazing is how little consumer agents can do in real life, at least partly because of roadblocks put up by different ",
+    "url": "https://www.theinformation.com/articles/amazons-instinctual-ai-shopping-move"
+  },
+  {
+    "id": "mxy47xhtog550f",
+    "date": "2026-12-22",
+    "sourceType": "portal",
+    "sourceName": "The Information",
+    "company": "",
+    "language": "en",
+    "title": "House Sends AI Export Control Bill to President Trump’s Desk",
+    "summary": "The House of Representatives approved a package of China-focused AI export control bills, known as the Export Controls Modernization Act, on Monday in a unanimous vote. The House’s vote sent the legislation, which passed the Senate on Sunday, to President Trump’s desk. The package includes the ...",
+    "url": "https://www.theinformation.com/briefings/house-sends-ai-export-control-bill-president-trumps-desk"
+  },
+  {
+    "id": "mxy47xht8yqqm3",
+    "date": "2026-12-22",
+    "sourceType": "portal",
+    "sourceName": "The Information",
+    "company": "",
+    "language": "en",
+    "title": "Anthropic Releases Claude Models Whose Safeguards Sparked Backlash",
+    "summary": "Anthropic on Monday released Claude Opus 5.6 and Claude Sonnet 5.6, updated versions of its core model lines that contain limitations on how other developers can use the models to train their own. Anthropic said Opus 5.6, used for coding and professional work, included more visual and spatial ...",
+    "url": "https://www.theinformation.com/briefings/anthropic-releases-claude-models-whose-safeguards-sparked-backlash"
+  },
+  {
+    "id": "mxy47xht14yie2",
+    "date": "2026-12-22",
+    "sourceType": "portal",
+    "sourceName": "The Information",
+    "company": "",
+    "language": "en",
+    "title": "Exclusive: OpenAI Hires More Top Communications Staff From Uber",
+    "summary": "At least two senior communications staff are leaving Uber to join OpenAI, following the AI company’s hiring earlier this month of former Uber President Jill Hazelbaker as its chief corporate affairs officer. Matt Kallman, who was head of communications and chief of staff to Uber CEO Dara ...",
+    "url": "https://www.theinformation.com/briefings/openai-hires-top-communications-staff-uber"
+  },
+  {
+    "id": "mxy47xhth2po06",
+    "date": "2026-12-22",
+    "sourceType": "portal",
+    "sourceName": "The Information",
+    "company": "",
+    "language": "en",
+    "title": "Exclusive: DeepSeek Model Can Break Into Some Web Apps In Less Than Five Minutes",
+    "summary": "Open-weight models such as DeepSeek V4.1 Flash can find and use security vulnerabilities to break into and steal data in some web applications in less than five minutes and at a cost of less than 25 cents, according to a new evaluation from Thoughtful Lab, a startup building self-improving AI ...",
+    "url": "https://www.theinformation.com/briefings/exclusive-deepseek-model-can-break-web-apps-less-five-minutes"
+  },
+  {
+    "id": "mxy47ycacphv9c",
+    "date": "2026-12-22",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
+    "summary": "Bipartisan support for legislation is a rebuke to the Trump administration’s handling of the Nvidia scandal Technology sector, Global trade",
+    "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mxy47ycaivlfo6",
+    "date": "2026-12-22",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "Your doomscrolling is Big Tech’s profit-maxing secret weapon",
+    "summary": "Europe's objections to TikTok’s ‘infinite scroll’ take aim at a powerful means of keeping users of social media engagedTechnology sector",
+    "url": "https://www.ft.com/content/13ca773c-6dc6-4209-ae0e-5a0e0204af36?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mxy47ycamgjuxo",
+    "date": "2026-12-22",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "AI could blow £110bn hole in UK public finances, think-tank warns",
+    "summary": "IPPR says the government needs to overhaul the tax system, particularly if the technology changes how income is generatedArtificial intelligence",
+    "url": "https://www.ft.com/content/283b8b3e-0833-48b1-a02f-0b2a5678fe16?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mxy47yca6s9ja4",
+    "date": "2026-12-22",
+    "sourceType": "portal",
+    "sourceName": "Financial Times",
+    "company": "",
+    "language": "en",
+    "title": "Do countries need their own AI models?",
+    "summary": "Non-US nations should look at sharing technology capabilitiesArtificial intelligence",
+    "url": "https://www.ft.com/content/ecb46268-b4e5-4860-b894-d9be75f4414c?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss"
+  },
+  {
+    "id": "mxy47yp4s4xdua",
+    "date": "2026-12-22",
+    "sourceType": "company",
+    "sourceName": "Google Gemini",
+    "company": "Google Gemini",
+    "language": "en",
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+  }
+]
